@@ -102,6 +102,28 @@ def git(repo: Path, *a):
         return "unknown"
 
 
+# Cloudflare's email obfuscation, which is on for the karazajac.io zone, turns anything shaped like
+# an address into a "[email protected]" link that only its script can read, so a sample such as
+# `ssh you@example.com` reached readers without JavaScript mangled. These pages publish no real
+# address, so every match is a sample: wrap it in the markers that tell Cloudflare to leave it.
+# Only text between tags is touched (never an attribute, a script or a style). The .onion, which
+# Cloudflare doesn't serve, gets the same harmless comments.
+ADDRESS = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+
+
+def email_off(body: str) -> str:
+    out, inside = [], None
+    for part in re.split(r"(<[^>]*>)", body):
+        if part.startswith("<"):
+            m = re.match(r"<(/?)(script|style)\b", part, re.I)
+            if m:
+                inside = None if m.group(1) else m.group(2).lower()
+            out.append(part)
+        else:
+            out.append(part if inside else ADDRESS.sub(r"<!--email_off-->\g<0><!--/email_off-->", part))
+    return "".join(out)
+
+
 # ── the frame every page shares ────────────────────────────────────────────────────────────────
 
 def page(*, path, title, description, body, nav, css_version, wide=False, extra_head=""):
@@ -150,7 +172,7 @@ def page(*, path, title, description, body, nav, css_version, wide=False, extra_
   </nav>
 </div>
 <div id="main">
-{body}
+{email_off(body)}
 </div>
 <footer class="site">
   <div class="cols">
