@@ -126,6 +126,10 @@ This is unaudited firmware from a hobby project.
 [RESEARCH.md](./RESEARCH.md) is the design brief: the hardware, the security model, the apps
 and the plan, with links to the public sources at its end.
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## License
 
 maki's own code is licensed under the MIT License: this repository ([LICENSE](LICENSE)), maki
