@@ -138,7 +138,7 @@ maki desktop's pages, down the left, in four groups:
   it needs isn't on maki.
 
 **About**, below them, has maki desktop's version and what it runs on, maki's, the updates, the
-MIT License and the third-party notices, links to the site, the docs and the source, whether maki
+BSD 3-Clause License and the third-party notices, links to the site, the docs and the source, whether maki
 desktop starts at login, and the folder it keeps its files in.
 
 ## Other systems

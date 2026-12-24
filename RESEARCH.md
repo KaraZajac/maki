@@ -361,7 +361,8 @@ Badge B stays sealed throughout, as a reference.
 
 ## 8. Open questions
 
-1. ~~**License.**~~ Settled (2026-09-29): maki's own code is MIT, in every repository, the
+1. ~~**License.**~~ Settled (2026-09-29 as MIT, BSD 3-Clause since 2026-12-24): maki's own
+   code is BSD 3-Clause, in every repository, the
    firmware's own crates and SDK included. `xous-core` is Apache-2.0, and `vault2`'s CTAP stack
    is Google's OpenSK, also Apache-2.0: those files stay Apache-2.0, the ones maki changed
    saying so (maki-firmware's `NOTICE.md`), and every download carries the notices of the code

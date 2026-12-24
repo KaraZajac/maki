@@ -132,7 +132,7 @@ Questions and ideas are welcome in this project's thread in [The Abyss](https://
 
 ## License
 
-maki's own code is licensed under the MIT License: this repository ([LICENSE](LICENSE)), maki
+maki's own code is licensed under the BSD 3-Clause License: this repository ([LICENSE](LICENSE)), maki
 desktop and the extension, the maki store, and maki's crates and SDK in the firmware. The firmware
 is a fork of Xous, whose files stay under the Apache License 2.0, those maki changed included; its
 `NOTICE.md` says which is which. Each download carries the licenses and notices of the code of

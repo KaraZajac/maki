@@ -4,6 +4,13 @@ maki's changes, newest first. It's in early development: each preview is a set o
 from the repositories as they were that day, not a release anyone has audited. Before the first
 one, maki was built a day at a time, and that's here too.
 
+## Since that preview
+
+- **License:** maki's own code is under the BSD 3-Clause License now, in every repository: maki
+  desktop, the extension, the store, and maki's crates and SDK in the firmware. It was MIT. The
+  downloads of 3 October 2026 and before keep the MIT License they came with, and the code of others
+  keeps its own.
+
 ## Preview, 2026-10-03
 
 maki's firmware (maki-firmware `5f3599ff5`), with maki desktop 0.1.6 and the extension 0.1.6, on the

@@ -62,7 +62,7 @@ nor any key made from it.
 
 ## What's maki's license?
 
-maki's own code is under the MIT License: maki desktop and the extension, the maki store, maki's
+maki's own code is under the BSD 3-Clause License: maki desktop and the extension, the maki store, maki's
 crates and SDK in the firmware, and these docs. The firmware is a fork of Xous, which is under the
 Apache License 2.0: its files stay under it, and the ones maki changed say so. Apps you write with
 the SDK are yours, under whatever license you choose.

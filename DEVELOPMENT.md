@@ -601,7 +601,8 @@ own), and the source archive reviewers rebuild it from (with BUILD.md). It rebui
 from that archive and checks it comes out the same, byte for byte, and lints it with web-ext.
 With an addons.mozilla.org API key in `WEB_EXT_API_KEY` and `WEB_EXT_API_SECRET`, it also sends it
 to Mozilla, with the source and `extension/amo-metadata.json` (the listing: its text, Privacy &
-Security, MIT, needs extra hardware, desktop Firefox only, and notes for the reviewers), and
+Security, the BSD 3-Clause license, sent as a custom one because Mozilla's list of licenses lacks it,
+needs extra hardware, desktop Firefox only, and notes for the reviewers), and
 saves the signed package. The manifest declares, as Mozilla requires, what the extension hands
 maki desktop, which Firefox counts as data leaving the browser: authentication info, browsing
 activity, financial info and communications. The privacy policy both stores ask for is

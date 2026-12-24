@@ -178,7 +178,7 @@ def page(*, path, title, description, body, nav, css_version, wide=False, extra_
   <div class="cols">
     <div>
       <div style="display:flex;align-items:center;gap:.6rem;color:var(--text);font-family:var(--mono);font-weight:700"><span style="width:1.6rem;height:1.6rem;display:inline-block">{MARK}</span>maki</div>
-      <p style="margin:.7rem 0 0;max-width:22rem">A security key that shows you what you&rsquo;re signing, for the DEF CON 34 badge. By <a href="https://karazajac.io/">.kara</a>. MIT License; the firmware builds on Xous (Apache 2.0): <a href="/download/#licenses">licenses</a>.</p>
+      <p style="margin:.7rem 0 0;max-width:22rem">A security key that shows you what you&rsquo;re signing, for the DEF CON 34 badge. By <a href="https://karazajac.io/">.kara</a>. BSD 3-Clause License; the firmware builds on Xous (Apache 2.0): <a href="/download/#licenses">licenses</a>.</p>
       <p style="margin:.7rem 0 0;max-width:22rem">Join <a href="https://karazajac.io/discord">The Abyss</a>, my Discord for cybersecurity, geopolitics, elections and privacy.</p>
     </div>
     <div><h4>maki</h4><ul>
